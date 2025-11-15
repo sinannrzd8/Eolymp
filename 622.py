@@ -1,0 +1,7 @@
+s=0
+n=int(input())
+a=bin(n)
+for i in(a):
+    if i=='1':
+        s+=1
+print(s)
